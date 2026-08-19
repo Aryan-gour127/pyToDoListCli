@@ -165,7 +165,7 @@ pyToDoListCli/
 ## 1️⃣ Clone the repository
 
 ```bash
-git clone https://github.com/your-username/pyToDoListCli.git
+git clone https://github.com/Aryan-gour127/pyToDoListCli
 ```
 
 ## 2️⃣ Enter the project folder
